@@ -1,0 +1,10 @@
+name: ara6095
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Walking & Cycling Mobility Curator — Registry of bike racks and bike repair shops (ARA 6095, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6095:
+    main: src/main.cr
