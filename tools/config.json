@@ -1,0 +1,33 @@
+{
+ "n": 6095,
+ "name": "Walking & Cycling Mobility Curator",
+ "function": "Registry of bike racks and bike repair shops",
+ "palette": "#a78bfa",
+ "layout": "rack",
+ "port": 60950,
+ "defaults": [
+  56.0,
+  21.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  35.0,
+  3.89,
+  48.0,
+  37.5
+ ],
+ "inputs": [
+  "Racks and shops to register",
+  "Already registered",
+  "Registered per week",
+  "Weeks of registering"
+ ],
+ "outputs": [
+  "Still to register",
+  "Needed per week",
+  "Projected registered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 104 V52 a14 14 0 0 1 28 0 v52 M46 104 V52 a14 14 0 0 1 28 0 v52 M74 104 V52 a14 14 0 0 1 28 0 v52\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M10 104 h100\" stroke=\"#a78bfa\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
